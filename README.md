@@ -28,9 +28,7 @@ My project uses :
 * [Twitter Bootstrap] - great UI boilerplate for modern web apps
 * [jQuery] - duh
 
-## Development
 
-Want to contribute? Great! Let's set it up first.
 #### Installation
 
 It requires [Node.js](https://nodejs.org/), [MongoDB](https://www.mongodb.com/) and [Redis](https://redis.io/) to run.
@@ -57,10 +55,6 @@ You can also use [Nodemon](https://nodemon.io/) using ```nodemon app.js``` inste
  - Write tests for this app
  - Make a Chrome/Firefox extension using which we can select the URL to be shortened on the page, right click and select the option to shorten the URL, which then connects to our REST API, retrieves and copies to the clipboard - the shortened URL.
 
-## Acknowledgement
-I started off learning about creating URL Shortener through this [blog](https://coligo.io/create-url-shortener-with-node-express-mongo/) where they used [Mongoose](https://mongoosejs.com/) instead of Native Mongo driver. 
-
-[//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
 
    [node.js]: <http://nodejs.org>
    [MongoDB]: <https://www.mongodb.com/>
